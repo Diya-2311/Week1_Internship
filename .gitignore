@@ -1,20 +1,49 @@
-# Python
+
+# Python cache files
 __pycache__/
 *.py[cod]
-*.pyo
+*$py.class
 
-# Virtual environment
-venv/
+# Virtual environments
 env/
+venv/
+.venv/
+
+# Django files
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
 
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
-# IDE
+# Firebase credentials
+firebase/serviceAccountKey.json
+serviceAccountKey.json
+google-services.json
+GoogleService-Info.plist
+firebase-adminsdk*.json
+
+# Static and media files generated locally
+media/
+staticfiles/
+
+# IDE settings
 .vscode/
 .idea/
 
-# Operating system
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# Test and coverage files
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.bak
